@@ -1,0 +1,15 @@
+name: FearTroll
+version: '${project.version}'
+main: com.feartroll.FearTroll
+api-version: '1.21'
+author: Fear
+description: Troll utilities for server staff
+commands:
+  troll:
+    description: Apply troll effects to a player
+    usage: /troll <alco|crash|shuffle|drop> <player> [1-5]
+    permission: feartroll.admin
+permissions:
+  feartroll.admin:
+    description: Allows usage of /troll command
+    default: op

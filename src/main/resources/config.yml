@@ -1,0 +1,22 @@
+# FearTroll Configuration
+
+settings:
+  alco-duration: 60
+  crash-duration: 12
+  crash-intensity: 3
+  max-particles-per-tick: 400
+
+# Дизайн сообщений админу
+# Плейсхолдеры: %player% %intensity% %prefix%
+messages:
+  prefix: "&8[&cFearTroll&8] "
+  no-permission: "%prefix%&cНедостаточно прав."
+  player-not-found: "%prefix%&cИгрок не найден."
+  usage: "%prefix%&cИспользование: /troll <alco|crash|shuffle|drop> <игрок> [1-5]"
+  invalid-intensity: "%prefix%&cМощность краша должна быть от 1 до 5."
+  alco-enabled: "%prefix%&aРежим опьянения включён для &e%player%"
+  alco-disabled: "%prefix%&aРежим опьянения выключен для &e%player%"
+  crash-started: "%prefix%&cКраш &4&l%intensity% &cзапущен на &e%player%"
+  shuffle-done: "%prefix%&aИнвентарь игрока &e%player% &aперемешан"
+  drop-done: "%prefix%&aИнвентарь игрока &e%player% &aсброшен"
+  self-troll: "%prefix%&cНельзя применять на себя."
